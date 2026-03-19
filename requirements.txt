@@ -1,0 +1,21 @@
+# OpenStack RAG Bot — зависимости
+# pip install -r requirements.txt
+
+# Embeddings и LLM
+transformers>=4.40
+sentence-transformers>=2.7
+torch>=2.0
+
+# Векторная БД
+chromadb>=0.5
+
+# Данные и утилиты
+requests>=2.31
+tqdm>=4.66
+
+# Интерфейс
+gradio>=4.0
+
+# Опционально — для ускорения на CPU
+# pip install intel-extension-for-transformers  # если Intel CPU
+# pip install ctransformers                     # GGUF модели без GPU
